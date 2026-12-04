@@ -8,7 +8,6 @@ var origin_fc = FeatureSetByRelationshipName($feature, "Culverts"); // Swap "Cul
 
 var id = $feature.guid; // Swap "guid" with the name of the field in your foriegn feature layer that contains unique identifiers.
 
-var match = First(Filter(origin_fc, "globalid = @id")); 
-// 
+var match = First(Filter(origin_fc, "globalid = @id")); // Double check that these field names are correct. 
 
 return match.culvert_id // return the desired field. Format: (match.YOUR_FIELD_NAME) 
