@@ -4,10 +4,8 @@ Some names and field names will need to be swapped out for your own feature laye
 Those are called out in the comments below.
 */
 
-var origin_fc = FeatureSetByRelationshipName($feature, "Culverts"); // Swap "Culverts" with the name of your origin feature layer.
+var origin_fc = FeatureSetByRelationshipName($feature, "Stormwater_Culvert")// Replace "Stormwater_Culvert" with the name of origin feature.
 
-var id = $feature.guid; // Swap "guid" with the name of the field in your foriegn feature layer that contains unique identifiers.
+var match = First(origin_fc)// This will return the first related feature from the origin feature class.
 
-var match = First(Filter(origin_fc, "globalid = @id")); // Double check that these field names are correct. 
-
-return match.culvert_id // return the desired field. Format: (match.YOUR_FIELD_NAME) 
+return match.culvert_id// Replace "culvert_id" with the name of the field you want to pull from the origin feature class.
