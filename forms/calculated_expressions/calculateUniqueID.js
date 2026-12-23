@@ -11,7 +11,7 @@ if(!IsEmpty($feature[featureIdFieldName])) {
 
 // Otherwise, the field is blank and the ID creation logic should run. 
 else {
-  var fullFeatureSet = FeatureSetById($map, "1a284b093c4-layer-17");  // Grab the full featureset as a variable. THIS WILL NEED TO BE UPDATED WITH THE CORRECT LAYER ID.
+  var fullFeatureSet = $FeatureSet;  // Grab the full featureset as a variable.
   Console("featureset Type: " + Count(fullFeatureSet)) //  Print it to the console to confirm object type.
 
   Console("currentNumberOfFeatures: " + currentNumberOfFeatures)
