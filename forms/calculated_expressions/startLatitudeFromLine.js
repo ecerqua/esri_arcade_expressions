@@ -1,3 +1,8 @@
+//-----------------------------------------------------------------
+// This script extracts the starting latitude from the path of a polyline array.
+// ASSUMES Web Mercator projection as the input.
+//-----------------------------------------------------------------
+
 var geom = Geometry($feature); // Get the feature geometry.
 var radius = 6378137.0; // Earths radius in meters.
 Console(geom);
