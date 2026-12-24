@@ -7,7 +7,7 @@ var geom = Geometry($feature); // Get the feature geometry.
 var radius = 6378137.0; // Earths radius in meters.
 Console(geom);
 
-var inletCoordinates = geom["paths"][0][0] // Extract the first coordinate from the paths array.
+var inletCoordinates = geom["paths"][0][0] // Extract the first coordinate from the paths array. Swap last digit to -1 to get the last coordinate pair.
 Console(inletCoordinates)
 
 var x = inletCoordinates.x; // Get the x-coordinate (Longitude) of the inlet coordinates.
