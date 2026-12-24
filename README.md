@@ -7,10 +7,10 @@ useful in multiple profiles and are then contained in the folder most relevant t
 ## Folder Structure/Directory
 
 ### Attribute Rules ([attribute_rules](https://github.com/ecerqua/esri_arcade_expressions/tree/main/attribute_rules))
-    Expressions relevent to attribute rules in ESRI Geodatabases. Primarily useful for Enterprise Geodatabases but can be used in File Geodatabases also. 
+Expressions relevent to attribute rules in ESRI Geodatabases. Primarily useful for Enterprise Geodatabases but can be used in File Geodatabases also. 
 
 ### Field Calculations ([field_calculations](https://github.com/ecerqua/esri_arcade_expressions/tree/main/field_calculations))
      
 
 ### Forms ([forms](https://github.com/ecerqua/esri_arcade_expressions/tree/main/forms))
-    Expressions relevant to feature editing forms in AGOL/Enterprise Portal web maps.
+Expressions relevant to feature editing forms in AGOL/Enterprise Portal web maps.
