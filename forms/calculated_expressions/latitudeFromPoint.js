@@ -1,5 +1,5 @@
 //-----------------------------------------------------------------
-// This script converts projected coordinates to WGS84 lat and long.
+// This script converts projected coordinates to WGS84 latitude.
 // ASSUMES Web Mercator projection as the input.
 //-----------------------------------------------------------------
 
